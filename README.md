@@ -1,3 +1,5 @@
+> **ARCHIVED / SUPERSEDED:** This repository is no longer maintained. Please use **[AVF — Automatic Video Finder](https://github.com)** instead.
+
 # DataSaverVideoFinder
 
 **DataSaverVideoFinder** is a lightweight, CPU-friendly Python utility that crawls local or network-mounted (NFS/SMB/ZFS) media libraries for video files exceeding a configurable size threshold, prioritizes MP4-containing folders, and generates an interactive nested HTML tree (or Word `.docx` report) with persistent browser checkboxes to track processed folders.
